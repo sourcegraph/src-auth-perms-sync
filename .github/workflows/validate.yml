@@ -142,7 +142,7 @@ jobs:
     env:
       PYTHON_VERSION: "3.11"
       # renovate: datasource=pypi depName=uv
-      UV_VERSION: "0.13.8"
+      UV_VERSION: "0.14.0"
 
     steps:
       - name: Check out code
@@ -184,7 +184,7 @@ jobs:
     env:
       PYTHON_VERSION: "3.11"
       # renovate: datasource=pypi depName=uv
-      UV_VERSION: "0.13.8"
+      UV_VERSION: "0.14.0"
 
     steps:
       - name: Check out code
@@ -246,7 +246,7 @@ jobs:
       PACKAGE_NAME: src-auth-perms-sync
       PYTHON_VERSION: "3.11"
       # renovate: datasource=pypi depName=uv
-      UV_VERSION: "0.13.8"
+      UV_VERSION: "0.14.0"
 
     steps:
       - name: Check out code

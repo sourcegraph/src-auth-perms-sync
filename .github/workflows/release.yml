@@ -55,7 +55,7 @@ jobs:
     env:
       PYTHON_VERSION: "3.11"
       # renovate: datasource=pypi depName=uv
-      UV_VERSION: "0.13.8"
+      UV_VERSION: "0.14.0"
 
     steps:
       - name: Check out release ref
@@ -115,7 +115,7 @@ jobs:
       PYTHON_VERSION: "3.11"
       TARGET_DESCRIPTION: ${{ matrix.target_description }}
       # renovate: datasource=pypi depName=uv
-      UV_VERSION: "0.13.8"
+      UV_VERSION: "0.14.0"
 
     steps:
       - name: Check out release ref
